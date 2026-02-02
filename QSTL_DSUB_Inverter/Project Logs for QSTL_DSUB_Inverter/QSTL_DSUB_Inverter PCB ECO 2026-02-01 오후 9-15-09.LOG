@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=GND Pin=J2-SH1
+Removed Pin From Net: NetName=GND Pin=J2-SH2
+Change Component Footprint: Designator=J2 Old Footprint=380-025-113L001 New Footprint=581-M25-213L461
+Change Component Comment : Designator=J2 Old Comment=Micro DSUB New Comment=Socket 25 P Micro DSUB
+Added Pin To Net: NetName=GND Pin=J2-26
+Added Pin To Net: NetName=GND Pin=J2-27
